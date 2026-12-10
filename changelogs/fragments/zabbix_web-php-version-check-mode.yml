@@ -1,0 +1,2 @@
+bugfixes:
+  - zabbix_web role - run ``php --version`` in check mode too. The task was skipped there, so setting ``zabbix_web_php_installed_version`` failed with ``'NoneType' object is not iterable``.
