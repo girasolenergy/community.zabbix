@@ -1,0 +1,2 @@
+minor_changes:
+  - zabbix_repo role - add ``zabbix_repo_deb_gpg_key_timeout`` (default ``60``) for downloading the Debian/Ubuntu GPG key. ``get_url`` used its default of 10 seconds, which fails when the TLS handshake with repo.zabbix.com is slow.

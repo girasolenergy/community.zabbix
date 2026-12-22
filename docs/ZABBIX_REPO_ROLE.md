@@ -69,6 +69,7 @@ CRB (CodeReady Builder), required for APM dependencies, must be enabled separate
 * `zabbix_repo_deb_schema`: Default: `https`. Option to change the web schema for the deb repository(http/https)
 * `zabbix_repo_deb_component`: The repository component for Debian installs. Default `main`.
 * `zabbix_repo_deb_gpg_key_url`: The URL to download the Zabbix GPG key from. Default `http://repo.zabbix.com/zabbix-official-repo.key`.
+* `zabbix_repo_deb_gpg_key_timeout`: Timeout in seconds for downloading the Zabbix GPG key. Default `60`.
 * `zabbix_repo_deb_include_deb_src`: True, if deb-src should be included in the zabbix.sources entry. Default `true`.
 * `zabbix_repo_deb_url`: The URL to the Zabbix repository.  Default `http://repo.zabbix.com/zabbix/{{ zabbix_repo_version }}/{{ ansible_distribution.lower() }}`
 * `zabbix_http_proxy`: Optional: HTTP proxy information.

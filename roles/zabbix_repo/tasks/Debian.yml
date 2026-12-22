@@ -35,6 +35,7 @@
     dest: "{{ zabbix_repo_gpg_key }}"
     mode: "0644"
     force: true
+    timeout: "{{ zabbix_repo_deb_gpg_key_timeout }}"
   environment:
     http_proxy: "{{ zabbix_http_proxy | default('') }}"
     https_proxy: "{{ zabbix_https_proxy | default('') }}"
